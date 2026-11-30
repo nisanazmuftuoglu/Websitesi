@@ -1,2 +1,2 @@
 # Websitesi
-Nisanaz Müftüoğlu Kişisel tanıtım Sayfas
+Nisanaz Müftüoğlu Kişisel tanıtım SayfasI
